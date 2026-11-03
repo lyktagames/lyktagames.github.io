@@ -487,10 +487,6 @@ window.siteMessages = {
     "en": "Warm",
     "sv": "Varmt"
   },
-  "we_know_how_to_make_great_software_and_what_we_like_in_games_like": {
-    "en": "We know what we like in games and how to build things that work. Like most developers, we use AI as part of our toolset to be more productive and make better games. We do not endorse or practice copying others, making slop or asset flips. We're in this for the gamers, because we are gamers too.",
-    "sv": "Vi vet vad vi gillar i spel och hur man bygger saker som fungerar. Precis som de flesta utvecklare använder vi AI som en del av vår verktygslåda för att bli mer produktiva och göra bättre spel. Vi varken stödjer eller ägnar oss åt att kopiera andra, producera skräp eller göra så kallade asset flips. Vi gör det här för spelarna, eftersom vi själva också är spelare."
-  },
   "we_re_a_swedish_indie_games_studio_making_games_we_d_want_to_play": {
     "en": "We're a Swedish indie games studio making games we'd want to play. Welcome to our little corner of game development.",
     "sv": "Vi är en svensk indiespelstudio som gör spel vi själva vill spela. Välkommen till vår lilla del av spelutvecklingsvärlden."

@@ -2,8 +2,24 @@
 (() => {
   const read = key => { try { return localStorage.getItem(key); } catch (_) { return null; } };
   const write = (key, value) => { try { localStorage.setItem(key, value); } catch (_) {} };
+  // The languages of our games, in the order their settings show them.
+  const languages = {
+    en: 'English', cs: 'Čeština', da: 'Dansk', de: 'Deutsch', es: 'Español (España)', 'es-419': 'Español (Latinoamérica)',
+    fr: 'Français', it: 'Italiano', hu: 'Magyar', nl: 'Nederlands', pl: 'Polski', 'pt-BR': 'Português (Brasil)',
+    'pt-PT': 'Português (Portugal)', fi: 'Suomi', sv: 'Svenska', tr: 'Türkçe', ru: 'Русский', uk: 'Українська',
+    th: 'ไทย', ko: '한국어', ja: '日本語', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'
+  };
+  // Three languages have two each; the browser's region or script says which.
+  function match(tag) {
+    tag = tag.toLowerCase();
+    const main = tag.split('-')[0];
+    const code = main === 'zh' ? (/hant/.test(tag) || (!/hans/.test(tag) && /-(tw|hk|mo)$/.test(tag)) ? 'zh-Hant' : 'zh-Hans')
+      : main === 'es' ? (/^es(-es)?$/.test(tag) ? 'es' : 'es-419')
+      : main === 'pt' ? (tag === 'pt-br' ? 'pt-BR' : 'pt-PT') : main;
+    return Object.hasOwn(languages, code) ? code : 'en';
+  }
   const saved = read('lykta.language');
-  let language = ['en', 'sv'].includes(saved) ? saved : /^sv(?:-|$)/i.test(navigator.language || '') ? 'sv' : 'en';
+  let language = saved && Object.hasOwn(languages, saved) ? saved : match(navigator.language || '');
   const theme = read('lykta.appearance');
   document.documentElement.lang = language;
   document.documentElement.dataset.theme = ['light', 'warm', 'dark'].includes(theme) ? theme : 'dark';
@@ -22,13 +38,21 @@
   window.addEventListener('load', sizeDeveloperMenu);
   document.addEventListener('languagechange', sizeDeveloperMenu);
   function translate() {
+    // Developer pages are only in English and Swedish; the saved choice stays for the other pages.
+    const developer = document.querySelector('.developer-nav');
+    if (developer && !['en', 'sv'].includes(language)) document.documentElement.lang = language = 'en';
     document.querySelectorAll('[data-i18n]').forEach(node => { node.textContent = t(node.dataset.i18n, node.textContent); });
     for (const attribute of ['aria-label', 'title', 'alt']) {
       document.querySelectorAll('[data-i18n-' + attribute + ']').forEach(node => node.setAttribute(attribute, t(node.getAttribute('data-i18n-' + attribute))));
     }
     sizeDeveloperMenu();
     const picker = document.getElementById('language');
-    if (picker) picker.value = language;
+    if (picker) {
+      if (!developer && picker.options.length < Object.keys(languages).length) {
+        picker.replaceChildren(...Object.entries(languages).map(([code, name]) => new Option(name, code)));
+      }
+      picker.value = language;
+    }
     document.querySelectorAll('[data-theme-choice]').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.themeChoice === document.documentElement.dataset.theme));
     });

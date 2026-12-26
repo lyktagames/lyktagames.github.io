@@ -1,522 +1,777 @@
 window.siteMessages = {
-  "01_connect": {
-    "en": "01 · Connect",
-    "sv": "01 · Koppla ihop"
-  },
-  "01_make_the_capsule_readable": {
-    "en": "01 · Make the capsule readable",
-    "sv": "01 · Gör kapselbilden lätt att läsa"
-  },
-  "02_branch": {
-    "en": "02 · Branch",
-    "sv": "02 · Förgrena"
-  },
-  "02_explain_the_hook_quickly": {
-    "en": "02 · Explain the hook quickly",
-    "sv": "02 · Förklara snabbt vad som lockar"
-  },
-  "03_complete": {
-    "en": "03 · Complete",
-    "sv": "03 · Slutför"
-  },
-  "03_give_each_screenshot_a_job": {
-    "en": "03 · Give each screenshot a job",
-    "sv": "03 · Låt varje skärmbild fylla en funktion"
-  },
-  "04_show_gameplay_immediately": {
-    "en": "04 · Show gameplay immediately",
-    "sv": "04 · Visa hur spelet spelas direkt"
-  },
-  "05_make_the_details_easy_to_scan": {
-    "en": "05 · Make the details easy to scan",
-    "sv": "05 · Gör detaljerna lätta att överblicka"
-  },
-  "06_choose_tags_that_fit": {
-    "en": "06 · Choose tags that fit",
-    "sv": "06 · Välj taggar som passar"
-  },
-  "Application deadline": {
-    "en": "Application deadline",
-    "sv": "Sista ansökningsdag"
-  },
-  "Apply by": {
-    "en": "Apply by",
-    "sv": "Ansök senast"
-  },
-  "Dates verified": {
-    "en": "Dates verified",
-    "sv": "Datum kontrollerade"
-  },
-  "Demo showcase": {
-    "en": "Demo showcase",
-    "sv": "Demovisning"
-  },
-  "Event": {
-    "en": "Event",
-    "sv": "Evenemang"
-  },
-  "Register by": {
-    "en": "Register by",
-    "sv": "Anmäl dig senast"
-  },
-  "Seasonal sale; enter discounts via Discount Management. Eligible games may join during the sale; no single application cutoff is stated.": {
-    "en": "Seasonal sale; enter discounts via Discount Management. Eligible games may join during the sale; no single application cutoff is stated.",
-    "sv": "Säsongsrea; ange rabatter via Discount Management. Spel som uppfyller kraven kan ansluta under rean. Ingen gemensam sista ansökningsdag anges."
-  },
-  "Starts": {
-    "en": "Starts",
-    "sv": "Start"
-  },
-  "Submissions close": {
-    "en": "Submissions close",
-    "sv": "Sista inlämning"
-  },
-  "Themed sale": {
-    "en": "Themed sale",
-    "sv": "Temarea"
-  },
   "about": {
     "en": "About",
-    "sv": "Om oss"
+    "sv": "Om oss",
+    "cs": "O nás",
+    "da": "Om os",
+    "de": "Über uns",
+    "es": "Sobre nosotros",
+    "es-419": "Sobre nosotros",
+    "fr": "À propos",
+    "it": "Chi siamo",
+    "hu": "Rólunk",
+    "nl": "Over ons",
+    "pl": "O nas",
+    "pt-BR": "Sobre nós",
+    "pt-PT": "Sobre nós",
+    "fi": "Tietoa meistä",
+    "tr": "Hakkımızda",
+    "ru": "О нас",
+    "uk": "Про нас",
+    "th": "เกี่ยวกับเรา",
+    "ko": "소개",
+    "ja": "私たちについて",
+    "zh-Hans": "关于我们",
+    "zh-Hant": "關於我們"
   },
   "about_lyktagames": {
     "en": "About · LyktaGames",
-    "sv": "Om oss · LyktaGames"
-  },
-  "about_this_game": {
-    "en": "About this game",
-    "sv": "Om spelet"
+    "sv": "Om oss · LyktaGames",
+    "cs": "O nás · LyktaGames",
+    "da": "Om os · LyktaGames",
+    "de": "Über uns · LyktaGames",
+    "es": "Sobre nosotros · LyktaGames",
+    "es-419": "Sobre nosotros · LyktaGames",
+    "fr": "À propos · LyktaGames",
+    "it": "Chi siamo · LyktaGames",
+    "hu": "Rólunk · LyktaGames",
+    "nl": "Over ons · LyktaGames",
+    "pl": "O nas · LyktaGames",
+    "pt-BR": "Sobre nós · LyktaGames",
+    "pt-PT": "Sobre nós · LyktaGames",
+    "fi": "Tietoa meistä · LyktaGames",
+    "tr": "Hakkımızda · LyktaGames",
+    "ru": "О нас · LyktaGames",
+    "uk": "Про нас · LyktaGames",
+    "th": "เกี่ยวกับเรา · LyktaGames",
+    "ko": "소개 · LyktaGames",
+    "ja": "私たちについて · LyktaGames",
+    "zh-Hans": "关于我们 · LyktaGames",
+    "zh-Hant": "關於我們 · LyktaGames"
   },
   "about_us": {
     "en": "about us",
-    "sv": "om oss"
-  },
-  "abstract": {
-    "en": "Abstract",
-    "sv": "Abstrakt"
-  },
-  "advice": {
-    "en": "Advice:",
-    "sv": "Råd:"
-  },
-  "and_52": {
-    "en": ", and",
-    "sv": ", och"
+    "sv": "om oss",
+    "cs": "o nás",
+    "da": "om os",
+    "de": "über uns",
+    "es": "sobre nosotros",
+    "es-419": "sobre nosotros",
+    "fr": "à propos de nous",
+    "it": "chi siamo",
+    "hu": "rólunk",
+    "nl": "over ons",
+    "pl": "o nas",
+    "pt-BR": "sobre nós",
+    "pt-PT": "sobre nós",
+    "fi": "tietoa meistä",
+    "tr": "hakkımızda",
+    "ru": "о нас",
+    "uk": "про нас",
+    "th": "เกี่ยวกับเรา",
+    "ko": "스튜디오 소개",
+    "ja": "私たちについて",
+    "zh-Hans": "关于我们",
+    "zh-Hant": "關於我們"
   },
   "appearance": {
     "en": "Appearance",
-    "sv": "Utseende"
-  },
-  "applyAgo": {
-    "en": "Application deadline passed {days} days ago",
-    "sv": "Ansökningstiden gick ut för {days} dagar sedan"
-  },
-  "applyAgoOne": {
-    "en": "Application deadline passed 1 day ago",
-    "sv": "Ansökningstiden gick ut för 1 dag sedan"
-  },
-  "applyPassed": {
-    "en": "Application deadline passed",
-    "sv": "Ansökningstiden har gått ut"
-  },
-  "applyToday": {
-    "en": "Application deadline today",
-    "sv": "Sista ansökningsdag i dag"
-  },
-  "applyWithin": {
-    "en": "Apply within {days} days",
-    "sv": "Ansök inom {days} dagar"
-  },
-  "applyWithinOne": {
-    "en": "Apply within 1 day",
-    "sv": "Ansök inom 1 dag"
-  },
-  "bring_the_separate_routes_into_one_connected_garden_follow_each_b": {
-    "en": "Bring the separate routes into one connected garden. Follow each branch back to its source and look for the missing connection. The finished pattern should show how every node belongs, turning a collection of small choices into a route you can read.",
-    "sv": "Förena de olika vägarna till en sammanhängande trädgård. Följ varje gren tillbaka till källan och leta efter kopplingen som saknas. Det färdiga mönstret ska visa hur varje nod hör ihop med resten, så att många små val bildar en tydlig väg."
-  },
-  "calendar": {
-    "en": "Calendar",
-    "sv": "Kalender"
-  },
-  "capsule_read_at_a_glance": {
-    "en": "Capsule · read at a glance",
-    "sv": "Kapselbild · tydlig vid första ögonkastet"
-  },
-  "choose_one_clear_subject_and_a_title_that_reads_at_thumbnail_size": {
-    "en": "Choose one clear subject and a title that reads at thumbnail size. Adjust the composition for each capsule shape so the art still suggests the game’s setting or play.",
-    "sv": "Välj ett tydligt motiv och en titel som går att läsa även i miniatyr. Anpassa kompositionen till varje kapselformat så att bilden fortfarande förmedlar spelets miljö eller spelmoment."
-  },
-  "compare_the_tags_of_games_closest_to_yours_and_review_the_similar": {
-    "en": "Compare the tags of games closest to yours, and review the similarly tagged games in Steam’s tag wizard. Choose specific tags that accurately describe your game. Tags help inform More Like This and other recommendations; they do not guarantee placement.",
-    "sv": "Jämför taggarna hos de spel som ligger närmast ditt eget och granska spelen med liknande taggar i Steams tagguide. Välj specifika taggar som ger en rättvis bild av ditt spel. Taggar används som underlag för More Like This och andra rekommendationer, men garanterar ingen placering."
-  },
-  "connect_the_garden": {
-    "en": "Connect the garden",
-    "sv": "Koppla ihop trädgården"
-  },
-  "cutoffUnknown": {
-    "en": "Application cutoff time and timezone unconfirmed.",
-    "sv": "Exakt sluttid och tidszon för ansökan är inte bekräftade."
+    "sv": "Utseende",
+    "cs": "Vzhled",
+    "da": "Udseende",
+    "de": "Darstellung",
+    "es": "Apariencia",
+    "es-419": "Apariencia",
+    "fr": "Apparence",
+    "it": "Aspetto",
+    "hu": "Megjelenés",
+    "nl": "Weergave",
+    "pl": "Wygląd",
+    "pt-BR": "Aparência",
+    "pt-PT": "Aspeto",
+    "fi": "Ulkoasu",
+    "tr": "Görünüm",
+    "ru": "Оформление",
+    "uk": "Вигляд",
+    "th": "รูปลักษณ์",
+    "ko": "화면 모드",
+    "ja": "外観",
+    "zh-Hans": "外观",
+    "zh-Hant": "外觀"
   },
   "dark": {
     "en": "Dark",
-    "sv": "Mörkt"
-  },
-  "dateMarker": {
-    "en": "date marker",
-    "sv": "datummarkör"
-  },
-  "daysAgo": {
-    "en": "{days} days ago",
-    "sv": "För {days} dagar sedan"
-  },
-  "description_guidance": {
-    "en": ". Description guidance:",
-    "sv": ". Råd om beskrivningar:"
+    "sv": "Mörkt",
+    "cs": "Tmavý",
+    "da": "Mørkt",
+    "de": "Dunkel",
+    "es": "Oscuro",
+    "es-419": "Oscuro",
+    "fr": "Sombre",
+    "it": "Scuro",
+    "hu": "Sötét",
+    "nl": "Donker",
+    "pl": "Ciemny",
+    "pt-BR": "Escuro",
+    "pt-PT": "Escuro",
+    "fi": "Tumma",
+    "tr": "Koyu",
+    "ru": "Тёмное",
+    "uk": "Темний",
+    "th": "มืด",
+    "ko": "어둡게",
+    "ja": "ダーク",
+    "zh-Hans": "深色",
+    "zh-Hant": "深色"
   },
   "discord_invitation": {
     "en": "Join our Discord for studio updates and announcements. Use the link below when you’re ready to open Discord.",
-    "sv": "Gå med i vår Discord för nyheter från studion. Använd länken nedan när du vill öppna Discord."
+    "sv": "Gå med i vår Discord för nyheter från studion. Använd länken nedan när du vill öppna Discord.",
+    "cs": "Přidejte se na náš Discord, kde najdete novinky a oznámení ze studia. Až budete chtít Discord otevřít, použijte odkaz níže.",
+    "da": "Vær med på vores Discord, og få nyheder fra studiet. Brug linket nedenfor, når du er klar til at åbne Discord.",
+    "de": "Komm auf unseren Discord, um Neuigkeiten und Ankündigungen aus dem Studio zu erhalten. Mit dem Link unten öffnest du Discord, wenn du so weit bist.",
+    "es": "Únete a nuestro Discord para enterarte de las novedades y los anuncios del estudio. Usa el enlace de abajo cuando quieras abrir Discord.",
+    "es-419": "Únete a nuestro Discord para enterarte de las novedades y los anuncios del estudio. Usa el enlace de abajo cuando quieras abrir Discord.",
+    "fr": "Rejoignez notre Discord pour suivre les nouvelles et les annonces du studio. Utilisez le lien ci-dessous quand vous voudrez ouvrir Discord.",
+    "it": "Unisciti al nostro Discord per seguire le novità e gli annunci dello studio. Usa il link qui sotto quando vuoi aprire Discord.",
+    "hu": "Csatlakozz a Discordunkhoz a stúdió híreiért és bejelentéseiért. Ha meg szeretnéd nyitni a Discordot, használd az alábbi linket.",
+    "nl": "Kom op onze Discord voor nieuws en aankondigingen van de studio. Gebruik de link hieronder wanneer je Discord wilt openen.",
+    "pl": "Dołącz do naszego Discorda, aby śledzić nowości i ogłoszenia studia. Gdy zechcesz otworzyć Discorda, użyj linku poniżej.",
+    "pt-BR": "Entre no nosso Discord para acompanhar as novidades e os anúncios do estúdio. Use o link abaixo quando quiser abrir o Discord.",
+    "pt-PT": "Junta-te ao nosso Discord para acompanhares as novidades e os anúncios do estúdio. Usa a ligação abaixo quando quiseres abrir o Discord.",
+    "fi": "Liity Discordiimme, niin saat studion uutiset ja ilmoitukset. Kun haluat avata Discordin, käytä alla olevaa linkkiä.",
+    "tr": "Stüdyodan haberler ve duyurular için Discord’umuza katıl. Discord’u açmak istediğinde aşağıdaki bağlantıyı kullan.",
+    "ru": "Заходите в наш Discord за новостями и анонсами студии. Когда захотите открыть Discord, воспользуйтесь ссылкой ниже.",
+    "uk": "Приєднуйтеся до нашого Discord, щоб стежити за новинами й анонсами студії. Коли захочете відкрити Discord, скористайтеся посиланням нижче.",
+    "th": "เข้าร่วม Discord ของเราเพื่อติดตามข่าวสารและประกาศจากสตูดิโอ เมื่อพร้อมจะเปิด Discord ให้ใช้ลิงก์ด้านล่าง",
+    "ko": "Discord에 참여해 스튜디오의 새 소식과 공지를 받아 보세요. Discord를 열고 싶을 때 아래 링크를 이용하세요.",
+    "ja": "Discordに参加して、スタジオの最新情報やお知らせを受け取りましょう。Discordを開くときは、下のリンクをご利用ください。",
+    "zh-Hans": "加入我们的 Discord，获取工作室的最新消息和公告。想打开 Discord 时，请使用下方链接。",
+    "zh-Hant": "加入我們的 Discord，取得工作室的最新消息和公告。想開啟 Discord 時，請使用下方連結。"
   },
   "discord_title": {
     "en": "Discord · Lykta Games",
-    "sv": "Discord · Lykta Games"
-  },
-  "end_with_one_call_to_action_either_wishlist_on_steam_or_join_discord": {
-    "en": "End with one call to action: either wishlist on Steam or join our Discord, not both. A single clear next step is more likely to be followed; offering a choice can mean viewers do neither.",
-    "sv": "Avsluta med en enda uppmaning: antingen lägga spelet på önskelistan på Steam eller gå med i vår Discord, inte båda. Ett enda tydligt nästa steg följs oftare; ett val kan leda till att tittarna inte gör någotdera."
-  },
-  "eventSpan": {
-    "en": "event span",
-    "sv": "evenemangets längd"
-  },
-  "event_types": {
-    "en": "Event types",
-    "sv": "Typer av evenemang"
-  },
-  "events_sales_deadlines": {
-    "en": "Events, sales & deadlines",
-    "sv": "Evenemang, reor & sista ansökningsdagar"
-  },
-  "example_capsule_with_a_clear_signal_garden_title_and_geometric_si": {
-    "en": "Example capsule with a clear Signal Garden title and geometric signal motif",
-    "sv": "Exempel på kapselbild med tydlig Signal Garden-titel och geometriskt signalmotiv"
-  },
-  "example_tags": {
-    "en": "Example tags",
-    "sv": "Exempel på taggar"
-  },
-  "festival_deadline": {
-    "en": "Festival deadline",
-    "sv": "Sista ansökningsdag till festival"
-  },
-  "fictional_example_hover_or_tap_an_area_for_guidance": {
-    "en": "Fictional example · Hover or tap an area for guidance",
-    "sv": "Påhittat exempel · Håll pekaren över eller tryck på ett område för råd"
-  },
-  "fictional_steam_style_store_example": {
-    "en": "Fictional Steam-style store example",
-    "sv": "Påhittat exempel på en butikssida i Steam-stil"
+    "sv": "Discord · Lykta Games",
+    "cs": "Discord · Lykta Games",
+    "da": "Discord · Lykta Games",
+    "de": "Discord · Lykta Games",
+    "es": "Discord · Lykta Games",
+    "es-419": "Discord · Lykta Games",
+    "fr": "Discord · Lykta Games",
+    "it": "Discord · Lykta Games",
+    "hu": "Discord · Lykta Games",
+    "nl": "Discord · Lykta Games",
+    "pl": "Discord · Lykta Games",
+    "pt-BR": "Discord · Lykta Games",
+    "pt-PT": "Discord · Lykta Games",
+    "fi": "Discord · Lykta Games",
+    "tr": "Discord · Lykta Games",
+    "ru": "Discord · Lykta Games",
+    "uk": "Discord · Lykta Games",
+    "th": "Discord · Lykta Games",
+    "ko": "Discord · Lykta Games",
+    "ja": "Discord · Lykta Games",
+    "zh-Hans": "Discord · Lykta Games",
+    "zh-Hant": "Discord · Lykta Games"
   },
   "first_game_update": {
-    "en": "We are still working on our first game. We plan to have a Steam page up in November 2026 and release the game in early 2027.",
-    "sv": "Vi arbetar fortfarande på vårt första spel. Vi planerar att ha en Steam-sida uppe i november 2026 och släppa spelet i början av 2027."
+    "en": "We are still working on our first game. We plan to have a Steam page up in January 2027 and release the game in early 2027.",
+    "sv": "Vi arbetar fortfarande på vårt första spel. Vi planerar att ha en Steam-sida uppe i januari 2027 och släppa spelet i början av 2027.",
+    "cs": "Stále pracujeme na naší první hře. Stránku na Steamu plánujeme na leden 2027 a vydání hry na začátek roku 2027.",
+    "da": "Vi arbejder stadig på vores første spil. Vi planlægger at have en Steam-side klar i januar 2027 og udgive spillet i begyndelsen af 2027.",
+    "de": "Wir arbeiten noch an unserem ersten Spiel. Die Steam-Seite planen wir für Januar 2027, die Veröffentlichung des Spiels für Anfang 2027.",
+    "es": "Seguimos trabajando en nuestro primer juego. Tenemos previsto publicar su página de Steam en enero de 2027 y lanzar el juego a principios de 2027.",
+    "es-419": "Seguimos trabajando en nuestro primer juego. Planeamos publicar su página de Steam en enero de 2027 y lanzar el juego a principios de 2027.",
+    "fr": "Nous travaillons toujours sur notre premier jeu. Nous prévoyons d’ouvrir sa page Steam en janvier 2027 et de sortir le jeu début 2027.",
+    "it": "Stiamo ancora lavorando al nostro primo gioco. Prevediamo di aprire la pagina Steam a gennaio 2027 e di pubblicare il gioco all’inizio del 2027.",
+    "hu": "Még dolgozunk az első játékunkon. A Steam-oldalt 2027 januárjára, a játék megjelenését 2027 elejére tervezzük.",
+    "nl": "We werken nog aan onze eerste game. We zijn van plan om in januari 2027 een Steam-pagina te hebben en de game begin 2027 uit te brengen.",
+    "pl": "Nadal pracujemy nad naszą pierwszą grą. Stronę na Steamie planujemy na styczeń 2027, a premierę gry na początek 2027 roku.",
+    "pt-BR": "Ainda estamos trabalhando no nosso primeiro jogo. Planejamos ter a página na Steam no ar em janeiro de 2027 e lançar o jogo no início de 2027.",
+    "pt-PT": "Ainda estamos a trabalhar no nosso primeiro jogo. Planeamos ter a página na Steam em janeiro de 2027 e lançar o jogo no início de 2027.",
+    "fi": "Työskentelemme yhä ensimmäisen pelimme parissa. Aiomme avata sen Steam-sivun tammikuussa 2027 ja julkaista pelin alkuvuodesta 2027.",
+    "tr": "Hâlâ ilk oyunumuz üzerinde çalışıyoruz. Steam sayfasını Ocak 2027’de açmayı, oyunu da 2027’nin başında çıkarmayı planlıyoruz.",
+    "ru": "Мы всё ещё работаем над нашей первой игрой. Страницу в Steam мы планируем открыть в январе 2027 года, а игру выпустить в начале 2027 года.",
+    "uk": "Ми досі працюємо над нашою першою грою. Сторінку в Steam плануємо відкрити в січні 2027 року, а гру випустити на початку 2027 року.",
+    "th": "เรายังคงทำเกมแรกของเราอยู่ เราวางแผนจะเปิดหน้า Steam ในเดือนมกราคม 2027 และวางจำหน่ายเกมช่วงต้นปี 2027",
+    "ko": "저희는 아직 첫 번째 게임을 만들고 있어요. 2027년 1월에 Steam 페이지를 열고 2027년 초에 게임을 출시할 계획이에요.",
+    "ja": "現在も最初のゲームを制作中です。2027年1月にSteamページを公開し、2027年初めにゲームを発売する予定です。",
+    "zh-Hans": "我们仍在制作第一款游戏，计划于 2027 年 1 月上线 Steam 页面，并在 2027 年初发售游戏。",
+    "zh-Hant": "我們仍在製作第一款遊戲，計劃於 2027 年 1 月推出 Steam 頁面，並在 2027 年初發行遊戲。"
   },
-  "follow_the_signal": {
-    "en": "Follow the signal",
-    "sv": "Följ signalen"
-  },
-  "follow_the_sources_for_full_listings_eligibility_and_applications": {
-    "en": ". Follow the sources for full listings, eligibility and applications.",
-    "sv": ". Följ källorna för fullständiga listor, deltagarvillkor och ansökningar."
-  },
-  "for_game_developers": {
-    "en": "For game developers",
-    "sv": "För spelutvecklare"
-  },
-  "game_jam": {
-    "en": "Game jam",
-    "sv": "Game jam"
-  },
-  "gamedev_calendrar": {
-    "en": "Gamedev Calendrar",
-    "sv": "Spelutvecklarkalender"
-  },
-  "gamedev_calendrar_lyktagames": {
-    "en": "Gamedev Calendrar · LyktaGames",
-    "sv": "Spelutvecklarkalender · LyktaGames"
-  },
-  "gameplay_first_guidance": {
-    "en": ". Gameplay-first guidance:",
-    "sv": ". Råd om att visa spelmoment först:"
+  "follow_youtube": {
+    "en": "Follow us on YouTube",
+    "sv": "Följ oss på YouTube",
+    "cs": "Sledujte nás na YouTube",
+    "da": "Følg os på YouTube",
+    "de": "Folge uns auf YouTube",
+    "es": "Síguenos en YouTube",
+    "es-419": "Síguenos en YouTube",
+    "fr": "Suivez-nous sur YouTube",
+    "it": "Seguici su YouTube",
+    "hu": "Kövess minket a YouTube-on",
+    "nl": "Volg ons op YouTube",
+    "pl": "Obserwuj nas na YouTube",
+    "pt-BR": "Siga a gente no YouTube",
+    "pt-PT": "Segue-nos no YouTube",
+    "fi": "Seuraa meitä YouTubessa",
+    "tr": "YouTube’da bizi takip et",
+    "ru": "Подписывайтесь на нас на YouTube",
+    "uk": "Стежте за нами на YouTube",
+    "th": "ติดตามเราบน YouTube",
+    "ko": "YouTube에서 팔로우하기",
+    "ja": "YouTubeでフォローする",
+    "zh-Hans": "在 YouTube 上关注我们",
+    "zh-Hant": "在 YouTube 上追蹤我們"
   },
   "games_title": {
     "en": "Our games · Lykta Games",
-    "sv": "Våra spel · Lykta Games"
+    "sv": "Våra spel · Lykta Games",
+    "cs": "Naše hry · Lykta Games",
+    "da": "Vores spil · Lykta Games",
+    "de": "Unsere Spiele · Lykta Games",
+    "es": "Nuestros juegos · Lykta Games",
+    "es-419": "Nuestros juegos · Lykta Games",
+    "fr": "Nos jeux · Lykta Games",
+    "it": "I nostri giochi · Lykta Games",
+    "hu": "Játékaink · Lykta Games",
+    "nl": "Onze games · Lykta Games",
+    "pl": "Nasze gry · Lykta Games",
+    "pt-BR": "Nossos jogos · Lykta Games",
+    "pt-PT": "Os nossos jogos · Lykta Games",
+    "fi": "Pelimme · Lykta Games",
+    "tr": "Oyunlarımız · Lykta Games",
+    "ru": "Наши игры · Lykta Games",
+    "uk": "Наші ігри · Lykta Games",
+    "th": "เกมของเรา · Lykta Games",
+    "ko": "우리 게임 · Lykta Games",
+    "ja": "ゲーム紹介 · Lykta Games",
+    "zh-Hans": "我们的游戏 · Lykta Games",
+    "zh-Hant": "我們的遊戲 · Lykta Games"
   },
   "get_our_games": {
     "en": "Our games",
-    "sv": "Våra spel"
-  },
-  "how_to_market_a_game_s_festival_calendar": {
-    "en": "How To Market A Game’s festival calendar",
-    "sv": "festivalkalendern hos How To Market A Game"
-  },
-  "illustrated_routing_puzzle_a_gold_signal_follows_a_winding_path_t": {
-    "en": "Illustrated routing puzzle: a gold signal follows a winding path through green diamond nodes",
-    "sv": "Illustrerat kopplingspussel: en guldfärgad signal följer en slingrande väg genom gröna rombformade noder"
-  },
-  "illustrative_concept_signal_garden": {
-    "en": "Illustrative concept · Signal Garden",
-    "sv": "Illustrerat koncept · Signal Garden"
-  },
-  "illustrative_media_trailer_followed_by_three_screenshots": {
-    "en": "Illustrative media: trailer followed by three screenshots",
-    "sv": "Exempelmaterial: trailer följd av tre skärmbilder"
-  },
-  "illustrative_no_video": {
-    "en": "Illustrative · no video",
-    "sv": "Illustration · ingen video"
-  },
-  "illustrative_routing_scene_connect_the_garden": {
-    "en": "Illustrative routing scene: connect the garden",
-    "sv": "Illustrerad kopplingsscen: koppla ihop trädgården"
-  },
-  "illustrative_routing_scene_follow_the_signal": {
-    "en": "Illustrative routing scene: follow the signal",
-    "sv": "Illustrerad kopplingsscen: följ signalen"
-  },
-  "illustrative_routing_scene_turn_and_branch": {
-    "en": "Illustrative routing scene: turn and branch",
-    "sv": "Illustrerad kopplingsscen: vrid och förgrena"
-  },
-  "illustrative_screenshot": {
-    "en": "Illustrative screenshot",
-    "sv": "Illustrerad skärmbild"
-  },
-  "inDays": {
-    "en": "In {days} days",
-    "sv": "Om {days} dagar"
-  },
-  "inOne": {
-    "en": "In 1 day",
-    "sv": "Om 1 dag"
-  },
-  "inProgress": {
-    "en": "In progress · ends in {days} days",
-    "sv": "Pågår · slutar om {days} dagar"
-  },
-  "inProgressOne": {
-    "en": "In progress · ends in 1 day",
-    "sv": "Pågår · slutar om 1 dag"
+    "sv": "Våra spel",
+    "cs": "Naše hry",
+    "da": "Vores spil",
+    "de": "Unsere Spiele",
+    "es": "Nuestros juegos",
+    "es-419": "Nuestros juegos",
+    "fr": "Nos jeux",
+    "it": "I nostri giochi",
+    "hu": "Játékaink",
+    "nl": "Onze games",
+    "pl": "Nasze gry",
+    "pt-BR": "Nossos jogos",
+    "pt-PT": "Os nossos jogos",
+    "fi": "Pelimme",
+    "tr": "Oyunlarımız",
+    "ru": "Наши игры",
+    "uk": "Наші ігри",
+    "th": "เกมของเรา",
+    "ko": "우리 게임",
+    "ja": "ゲーム紹介",
+    "zh-Hans": "我们的游戏",
+    "zh-Hant": "我們的遊戲"
   },
   "language": {
     "en": "Language",
-    "sv": "Språk"
+    "sv": "Språk",
+    "cs": "Jazyk",
+    "da": "Sprog",
+    "de": "Sprache",
+    "es": "Idioma",
+    "es-419": "Idioma",
+    "fr": "Langue",
+    "it": "Lingua",
+    "hu": "Nyelv",
+    "nl": "Taal",
+    "pl": "Język",
+    "pt-BR": "Idioma",
+    "pt-PT": "Idioma",
+    "fi": "Kieli",
+    "tr": "Dil",
+    "ru": "Язык",
+    "uk": "Мова",
+    "th": "ภาษา",
+    "ko": "언어",
+    "ja": "言語",
+    "zh-Hans": "语言",
+    "zh-Hant": "語言"
   },
   "light": {
     "en": "Light",
-    "sv": "Ljust"
-  },
-  "logic": {
-    "en": "Logic",
-    "sv": "Logik"
-  },
-  "long_description_advice": {
-    "en": "Long description advice",
-    "sv": "Råd om den längre beskrivningen"
-  },
-  "long_description_make_details_scannable": {
-    "en": "Long description · make details scannable",
-    "sv": "Längre beskrivning · gör detaljerna överskådliga"
+    "sv": "Ljust",
+    "cs": "Světlý",
+    "da": "Lyst",
+    "de": "Hell",
+    "es": "Claro",
+    "es-419": "Claro",
+    "fr": "Clair",
+    "it": "Chiaro",
+    "hu": "Világos",
+    "nl": "Licht",
+    "pl": "Jasny",
+    "pt-BR": "Claro",
+    "pt-PT": "Claro",
+    "fi": "Vaalea",
+    "tr": "Açık",
+    "ru": "Светлое",
+    "uk": "Світлий",
+    "th": "สว่าง",
+    "ko": "밝게",
+    "ja": "ライト",
+    "zh-Hans": "浅色",
+    "zh-Hant": "淺色"
   },
   "lykta_games_is_a_swedish_indie_games_studio_founded_by_a_develope": {
     "en": "Lykta Games is a Swedish indie games studio founded by a developer with close to 20 years of professional development experience and a history of making games on the side.",
-    "sv": "Lykta Games är en svensk indiespelstudio, grundad av en utvecklare med nästan 20 års yrkeserfarenhet av mjukvaruutveckling och många år av spelprojekt vid sidan av."
+    "sv": "Lykta Games är en svensk indiespelstudio, grundad av en utvecklare med nästan 20 års yrkeserfarenhet av mjukvaruutveckling och många år av spelprojekt vid sidan av.",
+    "cs": "Lykta Games je švédské nezávislé herní studio, které založil člověk s téměř 20 lety profesionálních zkušeností s vývojem softwaru a s řadou her vytvořených ve volném čase.",
+    "da": "Lykta Games er et svensk indiespilstudie, grundlagt af en udvikler med næsten 20 års professionel erfaring med softwareudvikling og mange års spilprojekter ved siden af.",
+    "de": "Lykta Games ist ein schwedisches Indie-Spielestudio, gegründet von einem Menschen mit fast 20 Jahren Berufserfahrung in der Softwareentwicklung und vielen eigenen Spieleprojekten nebenher.",
+    "es": "Lykta Games es un estudio sueco de juegos independientes, fundado por una persona con casi 20 años de experiencia profesional en desarrollo de software y una larga trayectoria creando juegos en su tiempo libre.",
+    "es-419": "Lykta Games es un estudio sueco de juegos independientes, fundado por una persona con casi 20 años de experiencia profesional en desarrollo de software y una larga trayectoria creando juegos en su tiempo libre.",
+    "fr": "Lykta Games est un studio suédois de jeux indépendants, fondé par une personne qui a près de 20 ans d’expérience professionnelle en développement logiciel et qui crée des jeux sur son temps libre depuis longtemps.",
+    "it": "Lykta Games è uno studio svedese di giochi indie, fondato da una persona con quasi 20 anni di esperienza professionale nello sviluppo di software e una lunga storia di giochi creati nel tempo libero.",
+    "hu": "A Lykta Games svéd független játékstúdió. Alapítója közel 20 éve dolgozik hivatásos szoftverfejlesztőként, és régóta készít játékokat a szabadidejében.",
+    "nl": "Lykta Games is een Zweedse indiegamestudio, opgericht door een ontwikkelaar met bijna 20 jaar professionele ervaring in softwareontwikkeling en een lange geschiedenis van games maken in de vrije tijd.",
+    "pl": "Lykta Games to szwedzkie niezależne studio gier, założone przez osobę z niemal 20-letnim doświadczeniem zawodowym w tworzeniu oprogramowania, która od dawna robi też gry po godzinach.",
+    "pt-BR": "A Lykta Games é um estúdio sueco de jogos independentes, fundado por uma pessoa com quase 20 anos de experiência profissional em desenvolvimento de software e uma longa história de jogos feitos nas horas vagas.",
+    "pt-PT": "A Lykta Games é um estúdio sueco de jogos independentes, fundado por uma pessoa com quase 20 anos de experiência profissional em desenvolvimento de software e uma longa história de jogos feitos nos tempos livres.",
+    "fi": "Lykta Games on ruotsalainen indiepelistudio. Sen perustajalla on lähes 20 vuoden ammattikokemus ohjelmistokehityksestä ja pitkä historia pelien tekemisestä vapaa-ajalla.",
+    "tr": "Lykta Games, yazılım geliştirmede yaklaşık 20 yıllık mesleki deneyimi olan ve uzun zamandır boş vakitlerinde oyun yapan bir geliştiricinin kurduğu İsveçli bir bağımsız oyun stüdyosudur.",
+    "ru": "Lykta Games — шведская независимая игровая студия. Её основал человек, который почти 20 лет профессионально занимается разработкой программ и давно делает игры в свободное время.",
+    "uk": "Lykta Games — шведська незалежна ігрова студія. Її заснувала людина, яка майже 20 років професійно займається розробкою програм і давно робить ігри у вільний час.",
+    "th": "Lykta Games เป็นสตูดิโอเกมอินดี้จากสวีเดน ก่อตั้งโดยนักพัฒนาที่มีประสบการณ์พัฒนาซอฟต์แวร์ระดับมืออาชีพเกือบ 20 ปี และทำเกมในเวลาว่างมายาวนาน",
+    "ko": "Lykta Games는 스웨덴의 인디 게임 스튜디오예요. 20년 가까이 전문 소프트웨어 개발 경력을 쌓고 틈틈이 게임을 만들어 온 개발자가 세웠어요.",
+    "ja": "Lykta Gamesは、スウェーデンのインディーゲームスタジオです。20年近くプロとしてソフトウェア開発に携わり、そのかたわらでゲームを作り続けてきた開発者が設立しました。",
+    "zh-Hans": "Lykta Games 是一家瑞典独立游戏工作室，创始人拥有近 20 年的专业软件开发经验，并一直在业余时间制作游戏。",
+    "zh-Hant": "Lykta Games 是一間瑞典獨立遊戲工作室，創辦人擁有近 20 年的專業軟體開發經驗，並一直在閒暇時間製作遊戲。"
   },
   "main": {
     "en": "Main",
-    "sv": "Huvudmeny"
+    "sv": "Huvudmeny",
+    "cs": "Hlavní menu",
+    "da": "Hovedmenu",
+    "de": "Hauptmenü",
+    "es": "Menú principal",
+    "es-419": "Menú principal",
+    "fr": "Menu principal",
+    "it": "Menu principale",
+    "hu": "Főmenü",
+    "nl": "Hoofdmenu",
+    "pl": "Menu główne",
+    "pt-BR": "Menu principal",
+    "pt-PT": "Menu principal",
+    "fi": "Päävalikko",
+    "tr": "Ana menü",
+    "ru": "Главное меню",
+    "uk": "Головне меню",
+    "th": "เมนูหลัก",
+    "ko": "주 메뉴",
+    "ja": "メインメニュー",
+    "zh-Hans": "主菜单",
+    "zh-Hant": "主選單"
   },
-  "name_the_genre_describe_what_the_player_does_and_give_one_distinc": {
-    "en": "Name the genre, describe what the player does, and give one distinctive reason to care. Use concrete action words; save background lore and detailed features for later.",
-    "sv": "Ange genren, beskriv vad spelaren gör och lyft fram något som gör spelet intressant. Använd konkreta handlingsord och spara bakgrundshistoria och detaljerade funktioner till senare."
+  "minigame_bring-back-the-river": {
+    "en": "You have a spoon, one small spring and a dead valley. Dig, and bring the river back to the sea.",
+    "sv": "Du har en sked, en liten källa och en död dal. Gräv och led floden tillbaka till havet.",
+    "cs": "Máte lžíci, jeden malý pramen a mrtvé údolí. Kopejte a přiveďte řeku zpátky k moři.",
+    "da": "Du har en ske, en lille kilde og en død dal. Grav, og led floden tilbage til havet.",
+    "de": "Du hast einen Löffel, eine kleine Quelle und ein totes Tal. Grabe und bring den Fluss zurück zum Meer.",
+    "es": "Tienes una cuchara, un pequeño manantial y un valle muerto. Cava y lleva el río de vuelta al mar.",
+    "es-419": "Tienes una cuchara, un pequeño manantial y un valle muerto. Cava y lleva el río de vuelta al mar.",
+    "fr": "Vous avez une cuillère, une petite source et une vallée morte. Creusez et ramenez la rivière à la mer.",
+    "it": "Hai un cucchiaio, una piccola sorgente e una valle morta. Scava e riporta il fiume al mare.",
+    "hu": "Van egy kanalad, egy kis forrásod és egy halott völgyed. Áss, és vezesd vissza a folyót a tengerhez.",
+    "nl": "Je hebt een lepel, een kleine bron en een dode vallei. Graaf en breng de rivier terug naar de zee.",
+    "pl": "Masz łyżkę, jedno małe źródło i martwą dolinę. Kop i doprowadź rzekę z powrotem do morza.",
+    "pt-BR": "Você tem uma colher, uma pequena nascente e um vale morto. Cave e leve o rio de volta ao mar.",
+    "pt-PT": "Tens uma colher, uma pequena nascente e um vale morto. Escava e leva o rio de volta ao mar.",
+    "fi": "Sinulla on lusikka, yksi pieni lähde ja kuollut laakso. Kaiva ja johda joki takaisin mereen.",
+    "tr": "Bir kaşığın, küçük bir pınarın ve ölü bir vadin var. Kaz ve nehri yeniden denize ulaştır.",
+    "ru": "У вас есть ложка, один маленький родник и мёртвая долина. Копайте и верните реку к морю.",
+    "uk": "У вас є ложка, одне маленьке джерело й мертва долина. Копайте й поверніть річку до моря.",
+    "th": "คุณมีช้อนหนึ่งคัน ตาน้ำเล็ก ๆ หนึ่งแห่ง และหุบเขาที่ตายแล้ว ขุดแล้วพาแม่น้ำกลับสู่ทะเล",
+    "ko": "숟가락 하나, 작은 샘 하나, 그리고 죽은 골짜기가 있어요. 땅을 파서 강을 다시 바다로 이끄세요.",
+    "ja": "あるのはスプーンと小さな泉、そして枯れた谷。掘り進めて、川をふたたび海へ導きましょう。",
+    "zh-Hans": "你有一把勺子、一处小小的泉眼和一座死寂的山谷。动手挖吧，把河流带回大海。",
+    "zh-Hant": "你有一把湯匙、一處小小的泉眼和一座死寂的山谷。動手挖吧，把河流帶回大海。"
   },
-  "official_asset_guidance": {
-    "en": ". Official asset guidance:",
-    "sv": ". Officiella råd om bildmaterial:"
+  "minigame_landscape": {
+    "en": "Shape a small island that floats in space, and watch rivers, forests and villages find their places.",
+    "sv": "Forma en liten ö som svävar i rymden och se floder, skogar och byar hitta sina platser.",
+    "cs": "Vytvarujte malý ostrov, který se vznáší ve vesmíru, a sledujte, jak si řeky, lesy a vesnice najdou své místo.",
+    "da": "Form en lille ø, der svæver i rummet, og se floder, skove og landsbyer finde deres plads.",
+    "de": "Forme eine kleine Insel, die im Weltraum schwebt, und sieh zu, wie Flüsse, Wälder und Dörfer ihren Platz finden.",
+    "es": "Da forma a una pequeña isla que flota en el espacio y mira cómo los ríos, los bosques y los pueblos encuentran su lugar.",
+    "es-419": "Dale forma a una pequeña isla que flota en el espacio y mira cómo los ríos, los bosques y los pueblos encuentran su lugar.",
+    "fr": "Façonnez une petite île qui flotte dans l’espace et regardez les rivières, les forêts et les villages trouver leur place.",
+    "it": "Modella una piccola isola che fluttua nello spazio e guarda fiumi, foreste e villaggi trovare il loro posto.",
+    "hu": "Formálj meg egy kis szigetet, amely az űrben lebeg, és nézd, ahogy a folyók, erdők és falvak megtalálják a helyüket.",
+    "nl": "Geef vorm aan een klein eiland dat in de ruimte zweeft en zie hoe rivieren, bossen en dorpen hun plek vinden.",
+    "pl": "Ukształtuj małą wyspę unoszącą się w kosmosie i patrz, jak rzeki, lasy i wioski znajdują swoje miejsce.",
+    "pt-BR": "Dê forma a uma pequena ilha que flutua no espaço e veja rios, florestas e vilas encontrarem seu lugar.",
+    "pt-PT": "Dá forma a uma pequena ilha que flutua no espaço e vê os rios, as florestas e as aldeias encontrarem o seu lugar.",
+    "fi": "Muotoile pieni saari, joka leijuu avaruudessa, ja katso, kuinka joet, metsät ja kylät löytävät paikkansa.",
+    "tr": "Uzayda süzülen küçük bir adaya biçim ver; nehirlerin, ormanların ve köylerin yerini bulmasını izle.",
+    "ru": "Создайте маленький остров, парящий в космосе, и смотрите, как реки, леса и деревни находят своё место.",
+    "uk": "Створіть маленький острів, що ширяє в космосі, і дивіться, як річки, ліси й села знаходять своє місце.",
+    "th": "ปั้นเกาะเล็ก ๆ ที่ลอยอยู่ในอวกาศ แล้วเฝ้าดูแม่น้ำ ป่า และหมู่บ้านค้นพบที่ของตัวเอง",
+    "ko": "우주에 떠 있는 작은 섬을 빚고, 강과 숲과 마을이 제자리를 찾아가는 모습을 지켜보세요.",
+    "ja": "宇宙に浮かぶ小さな島を形づくり、川や森や村がそれぞれの居場所を見つけるのを見守りましょう。",
+    "zh-Hans": "塑造一座漂浮在太空中的小岛，看河流、森林和村庄找到自己的位置。",
+    "zh-Hant": "塑造一座漂浮在太空中的小島，看河流、森林和村莊找到自己的位置。"
   },
-  "official_description_guidance": {
-    "en": "Official description guidance:",
-    "sv": "Officiella råd om beskrivningar:"
+  "minigames": {
+    "en": "Minigames",
+    "sv": "Minispel",
+    "cs": "Minihry",
+    "da": "Minispil",
+    "de": "Minispiele",
+    "es": "Minijuegos",
+    "es-419": "Minijuegos",
+    "fr": "Mini-jeux",
+    "it": "Minigiochi",
+    "hu": "Minijátékok",
+    "nl": "Minigames",
+    "pl": "Minigry",
+    "pt-BR": "Minijogos",
+    "pt-PT": "Minijogos",
+    "fi": "Minipelit",
+    "tr": "Mini oyunlar",
+    "ru": "Мини-игры",
+    "uk": "Мініігри",
+    "th": "มินิเกม",
+    "ko": "미니게임",
+    "ja": "ミニゲーム",
+    "zh-Hans": "小游戏",
+    "zh-Hant": "小遊戲"
   },
-  "official_discovery_and_tag_guidance": {
-    "en": "Official discovery and tag guidance:",
-    "sv": "Officiella råd om synlighet och taggar:"
+  "minigames_intro": {
+    "en": "Small games to test game ideas, available on itch.io.",
+    "sv": "Små spel där vi testar spelidéer. De finns på itch.io.",
+    "cs": "Malé hry, na kterých zkoušíme herní nápady. Najdete je na itch.io.",
+    "da": "Små spil, hvor vi afprøver spilidéer. De findes på itch.io.",
+    "de": "Kleine Spiele, mit denen wir Spielideen testen. Es gibt sie auf itch.io.",
+    "es": "Juegos pequeños para probar ideas, disponibles en itch.io.",
+    "es-419": "Juegos pequeños para probar ideas, disponibles en itch.io.",
+    "fr": "De petits jeux pour tester des idées, disponibles sur itch.io.",
+    "it": "Piccoli giochi per provare idee, disponibili su itch.io.",
+    "hu": "Kis játékok, amelyekkel játékötleteket próbálunk ki. Az itch.io-n érhetők el.",
+    "nl": "Kleine games om game-ideeën te testen, beschikbaar op itch.io.",
+    "pl": "Małe gry, w których sprawdzamy pomysły. Są dostępne na itch.io.",
+    "pt-BR": "Jogos pequenos para testar ideias, disponíveis no itch.io.",
+    "pt-PT": "Jogos pequenos para testar ideias, disponíveis no itch.io.",
+    "fi": "Pieniä pelejä, joilla kokeilemme peli-ideoita. Ne löytyvät itch.iosta.",
+    "tr": "Oyun fikirlerini denediğimiz küçük oyunlar. Hepsi itch.io’da.",
+    "ru": "Небольшие игры, в которых мы проверяем игровые идеи. Они доступны на itch.io.",
+    "uk": "Невеликі ігри, у яких ми перевіряємо ігрові ідеї. Вони доступні на itch.io.",
+    "th": "เกมเล็ก ๆ สำหรับทดลองไอเดียเกม มีให้เล่นบน itch.io",
+    "ko": "게임 아이디어를 시험해 보는 작은 게임들이에요. itch.io에서 만나 보세요.",
+    "ja": "ゲームのアイデアを試すための小さなゲームです。itch.ioで公開しています。",
+    "zh-Hans": "用来测试游戏创意的小型游戏，可在 itch.io 上游玩。",
+    "zh-Hant": "用來測試遊戲點子的小型遊戲，可在 itch.io 上遊玩。"
   },
-  "official_screenshot_requirements_and_guidance": {
-    "en": "Official screenshot requirements and guidance:",
-    "sv": "Officiella krav och råd om skärmbilder:"
-  },
-  "oneAgo": {
-    "en": "1 day ago",
-    "sv": "För 1 dag sedan"
+  "minigames_play": {
+    "en": "Play in the browser or download for Windows and Linux. For 1 to 4 players at one screen, with keyboard, mouse or gamepad.",
+    "sv": "Spela i webbläsaren eller ladda ner för Windows och Linux. För 1 till 4 spelare vid samma skärm, med tangentbord, mus eller handkontroll.",
+    "cs": "Hrajte v prohlížeči nebo si je stáhněte pro Windows a Linux. Pro 1 až 4 hráče u jedné obrazovky, s klávesnicí, myší nebo ovladačem.",
+    "da": "Spil i browseren, eller hent til Windows og Linux. For 1 til 4 spillere ved samme skærm, med tastatur, mus eller controller.",
+    "de": "Spiele im Browser oder lade sie für Windows und Linux herunter. Für 1 bis 4 Personen an einem Bildschirm, mit Tastatur, Maus oder Controller.",
+    "es": "Juega en el navegador o descárgalos para Windows y Linux. De 1 a 4 jugadores en una misma pantalla, con teclado, ratón o mando.",
+    "es-419": "Juega en el navegador o descárgalos para Windows y Linux. De 1 a 4 jugadores en una misma pantalla, con teclado, mouse o control.",
+    "fr": "Jouez dans le navigateur ou téléchargez-les pour Windows et Linux. De 1 à 4 personnes sur un même écran, au clavier, à la souris ou à la manette.",
+    "it": "Gioca nel browser o scaricali per Windows e Linux. Da 1 a 4 giocatori sullo stesso schermo, con tastiera, mouse o controller.",
+    "hu": "Játssz a böngészőben, vagy töltsd le Windowsra és Linuxra. 1–4 játékosnak egy képernyőnél, billentyűzettel, egérrel vagy kontrollerrel.",
+    "nl": "Speel in de browser of download voor Windows en Linux. Voor 1 tot 4 spelers aan één scherm, met toetsenbord, muis of controller.",
+    "pl": "Graj w przeglądarce lub pobierz na Windows i Linux. Dla 1 do 4 graczy przy jednym ekranie, z klawiaturą, myszą lub kontrolerem.",
+    "pt-BR": "Jogue no navegador ou baixe para Windows e Linux. De 1 a 4 jogadores na mesma tela, com teclado, mouse ou controle.",
+    "pt-PT": "Joga no navegador ou descarrega para Windows e Linux. De 1 a 4 jogadores no mesmo ecrã, com teclado, rato ou comando.",
+    "fi": "Pelaa selaimessa tai lataa Windowsille ja Linuxille. 1–4 pelaajalle saman näytön ääressä, näppäimistöllä, hiirellä tai ohjaimella.",
+    "tr": "Tarayıcıda oyna ya da Windows ve Linux için indir. Aynı ekranda 1–4 oyuncu için; klavye, fare veya kumandayla.",
+    "ru": "Играйте в браузере или скачайте для Windows и Linux. Для 1–4 игроков за одним экраном, с клавиатурой, мышью или геймпадом.",
+    "uk": "Грайте в браузері або завантажте для Windows і Linux. Для 1–4 гравців за одним екраном, з клавіатурою, мишею чи геймпадом.",
+    "th": "เล่นในเบราว์เซอร์ หรือดาวน์โหลดสำหรับ Windows และ Linux สำหรับผู้เล่น 1 ถึง 4 คนในหน้าจอเดียว ใช้แป้นพิมพ์ เมาส์ หรือจอย",
+    "ko": "브라우저에서 플레이하거나 Windows와 Linux용으로 내려받으세요. 한 화면에서 1~4명이 키보드, 마우스 또는 컨트롤러로 즐길 수 있어요.",
+    "ja": "ブラウザーで遊ぶか、WindowsまたはLinux版をダウンロードできます。1つの画面で1～4人、キーボード、マウス、コントローラーに対応しています。",
+    "zh-Hans": "可在浏览器中游玩，也可下载 Windows 和 Linux 版本。支持 1 至 4 人同屏，可使用键盘、鼠标或手柄。",
+    "zh-Hant": "可在瀏覽器中遊玩，也可下載 Windows 和 Linux 版本。支援 1 至 4 人同螢幕，可使用鍵盤、滑鼠或控制器。"
   },
   "open_discord": {
     "en": "Open Discord",
-    "sv": "Öppna Discord"
-  },
-  "ordered_by_application_deadline_when_known_otherwise_start_submis": {
-    "en": "Ordered by application deadline when known, otherwise start/submission date. Verification is recorded per event; curated dates were checked 28 October 2026. Steam event dates and known registration deadlines are labeled separately. Jam times are in UTC; festival cutoff times and time zones are unconfirmed.",
-    "sv": "Sorterat efter sista ansökningsdag när den är känd, annars efter start- eller inlämningsdatum. Datumkontroller anges för varje evenemang; manuellt sammanställda datum kontrollerades den 28 oktober 2026. Steam-evenemangens datum och kända anmälningsfrister visas separat. Tider för game jams anges i UTC; festivalernas exakta sluttider och tidszoner är inte bekräftade."
-  },
-  "put_a_gameplay_trailer_first_viewers_may_skip_or_scrub_through_it": {
-    "en": "Put a gameplay trailer first. Viewers may skip or scrub through it to judge the genre, art and whether the play appeals to them. Open with the core loop: a player action and its result, without a logo, cinematic or lore intro.",
-    "sv": "Lägg en trailer med spelmoment först. Tittare kan hoppa över delar eller spola för att bedöma genre, grafik och om spelet verkar roligt. Börja med det centrala spelmomentet: en handling och dess resultat, utan logotyp, filmsekvens eller inledande bakgrundshistoria."
-  },
-  "puzzle": {
-    "en": "Puzzle",
-    "sv": "Pussel"
-  },
-  "rotate_a_junction_to_change_where_the_signal_travels_a_branching_": {
-    "en": "Rotate a junction to change where the signal travels. A branching connection can carry it towards more than one node, so a useful turn in one part of the garden may change another route. Try a connection, follow both branches and adjust the junctions together.",
-    "sv": "Vrid en koppling för att ändra signalens väg. En förgrening kan leda den mot flera noder, så en ändring i en del av trädgården kan påverka en annan väg. Prova en koppling, följ båda grenarna och anpassa kopplingarna tillsammans."
-  },
-  "route_glowing_signals_through_a_geometric_garden_in_this_abstract": {
-    "en": "Route glowing signals through a geometric garden in this abstract puzzle concept. Turn junctions, split paths, and connect every node.",
-    "sv": "Led lysande signaler genom en geometrisk trädgård i det här abstrakta pusselkonceptet. Vrid kopplingar, förgrena vägar och anslut varje nod."
-  },
-  "screenshots_give_each_a_job": {
-    "en": "Screenshots · give each a job",
-    "sv": "Skärmbilder · låt varje bild fylla en funktion"
-  },
-  "short_description_explain_the_hook": {
-    "en": "Short description · explain the hook",
-    "sv": "Kort beskrivning · förklara vad som lockar"
-  },
-  "showAdvice": {
-    "en": "show advice",
-    "sv": "visa råd"
-  },
-  "show_different_activities_situations_and_views_from_actual_gamepl": {
-    "en": "Show different activities, situations and views from actual gameplay. Keep useful interface elements visible when they help explain play; avoid repeating the same scene.",
-    "sv": "Visa olika aktiviteter, situationer och vyer från det faktiska spelet. Behåll gränssnittselement som hjälper till att förklara hur man spelar och undvik att upprepa samma scen."
-  },
-  "sources": {
-    "en": "Sources:",
-    "sv": "Källor:"
-  },
-  "start_at_a_glowing_source_and_trace_its_route_through_the_garden_": {
-    "en": "Start at a glowing source and trace its route through the garden. Each connection gives the signal a way forward; an unlit node shows where the route still needs work. Look along the whole path before choosing your next move.",
-    "sv": "Börja vid en lysande källa och följ dess väg genom trädgården. Varje koppling leder signalen vidare; en släckt nod visar var vägen ännu behöver arbete. Se över hela sträckan innan du väljer nästa drag."
-  },
-  "start_with_accurate_specific_genre_and_gameplay_tags_order_them_b": {
-    "en": "Start with accurate, specific genre and gameplay tags. Order them by relevance to the experience; a popular tag is only useful if it describes your game.",
-    "sv": "Börja med korrekta och specifika taggar för genre och spelmoment. Ordna dem efter hur väl de beskriver upplevelsen. En populär tagg är bara användbar om den faktiskt passar ditt spel."
-  },
-  "steam_event": {
-    "en": "Steam event",
-    "sv": "Steam-evenemang"
-  },
-  "steam_page_design": {
-    "en": "Steam Page Design",
-    "sv": "Utforma din Steam-sida"
-  },
-  "steam_page_design_lyktagames": {
-    "en": "Steam Page Design · LyktaGames",
-    "sv": "Utforma din Steam-sida · LyktaGames"
+    "sv": "Öppna Discord",
+    "cs": "Otevřít Discord",
+    "da": "Åbn Discord",
+    "de": "Discord öffnen",
+    "es": "Abrir Discord",
+    "es-419": "Abrir Discord",
+    "fr": "Ouvrir Discord",
+    "it": "Apri Discord",
+    "hu": "Discord megnyitása",
+    "nl": "Discord openen",
+    "pl": "Otwórz Discorda",
+    "pt-BR": "Abrir o Discord",
+    "pt-PT": "Abrir o Discord",
+    "fi": "Avaa Discord",
+    "tr": "Discord’u aç",
+    "ru": "Открыть Discord",
+    "uk": "Відкрити Discord",
+    "th": "เปิด Discord",
+    "ko": "Discord 열기",
+    "ja": "Discordを開く",
+    "zh-Hans": "打开 Discord",
+    "zh-Hant": "開啟 Discord"
   },
   "studio_home": {
     "en": "Lykta Games — Welcome",
-    "sv": "Lykta Games — Välkommen"
+    "sv": "Lykta Games — Välkommen",
+    "cs": "Lykta Games — Vítejte",
+    "da": "Lykta Games — Velkommen",
+    "de": "Lykta Games — Willkommen",
+    "es": "Lykta Games — Inicio",
+    "es-419": "Lykta Games — Inicio",
+    "fr": "Lykta Games — Bienvenue",
+    "it": "Lykta Games — Home",
+    "hu": "Lykta Games — Üdvözlünk",
+    "nl": "Lykta Games — Welkom",
+    "pl": "Lykta Games — Witamy",
+    "pt-BR": "Lykta Games — Início",
+    "pt-PT": "Lykta Games — Início",
+    "fi": "Lykta Games — Tervetuloa",
+    "tr": "Lykta Games — Hoş geldin",
+    "ru": "Lykta Games — Добро пожаловать",
+    "uk": "Lykta Games — Ласкаво просимо",
+    "th": "Lykta Games — ยินดีต้อนรับ",
+    "ko": "Lykta Games — 환영합니다",
+    "ja": "Lykta Games — ようこそ",
+    "zh-Hans": "Lykta Games — 欢迎",
+    "zh-Hant": "Lykta Games — 歡迎"
   },
   "studio_name": {
     "en": "Lykta is Swedish for lantern, so our name means “Lantern Games”. We wanted a distinctive name, so we chose Lykta Games.",
-    "sv": "På engelska betyder lykta “lantern”, så vårt namn betyder “Lantern Games”. Vi ville ha ett eget, särpräglat namn och valde därför Lykta Games."
-  },
-  "tag_research_advice": {
-    "en": "Tag research advice:",
-    "sv": "Råd om att undersöka taggar:"
-  },
-  "tags_describe_the_play": {
-    "en": "Tags · describe the play",
-    "sv": "Taggar · beskriv spelupplevelsen"
-  },
-  "this_is_based_on_what_we_ve_learned_about_making_a_good_steam_pag": {
-    "en": "This is based on what we’ve learned about making a good Steam page. We haven’t yet confirmed what works through our own experience, so treat it as guidance we’re learning from and putting into practice.",
-    "sv": "Det här bygger på vad vi har lärt oss om att skapa en bra Steam-sida. Vi har ännu inte bekräftat vad som fungerar genom egen erfarenhet. Se det som råd vi lär oss av och försöker omsätta i praktiken."
-  },
-  "timeline": {
-    "en": "{title} timeline",
-    "sv": "Tidslinje: {title}"
-  },
-  "timelineKey": {
-    "en": "Today: {date} · Mint line · Bars: events · Dots: starts/submissions · Diamonds: apply by.",
-    "sv": "I dag: {date} · Mintgrön linje · Staplar: evenemang · Punkter: start/inlämning · Romber: sista ansökningsdag."
-  },
-  "today": {
-    "en": "Today",
-    "sv": "I dag"
-  },
-  "trailer": {
-    "en": "Trailer",
-    "sv": "Trailer"
-  },
-  "trailer_advice": {
-    "en": "Trailer advice:",
-    "sv": "Råd om trailers:"
-  },
-  "trailer_show_the_core_loop": {
-    "en": "Trailer · show the core loop",
-    "sv": "Trailer · visa spelets grundläggande spelmoment"
-  },
-  "turn_and_branch": {
-    "en": "Turn and branch",
-    "sv": "Vrid och förgrena"
-  },
-  "use_clear_shots_of_about_3_5_seconds_that_make_sense_when_sampled": {
-    "en": "Use clear shots of about 3–5 seconds that make sense when sampled. Keep useful UI visible and action readable with sound off; add variety that shows more of the play.",
-    "sv": "Använd tydliga klipp på ungefär 3–5 sekunder som går att förstå även var för sig. Låt användbara gränssnittselement synas och gör händelserna begripliga utan ljud. Variera klippen så att de visar mer av spelet."
-  },
-  "use_short_sections_and_descriptive_headings_to_explain_the_experi": {
-    "en": "Use short sections and descriptive headings to explain the experience. Describe features truthfully and specifically, so players can tell what they will actually be able to do. Use short animated gameplay previews alongside the text to show key actions and how features work. Keep each preview focused on one idea.",
-    "sv": "Förklara upplevelsen med korta avsnitt och beskrivande rubriker. Beskriv funktionerna ärligt och konkret, så att spelaren förstår vad det faktiskt går att göra. Använd korta animerade förhandsvisningar av spelet intill texten för att visa viktiga handlingar och hur funktionerna fungerar. Låt varje förhandsvisning fokusera på en sak."
+    "sv": "På engelska betyder lykta “lantern”, så vårt namn betyder “Lantern Games”. Vi ville ha ett eget, särpräglat namn och valde därför Lykta Games.",
+    "cs": "Lykta znamená švédsky lucerna, takže náš název znamená „Lantern Games“. Chtěli jsme osobité jméno, a proto jsme zvolili Lykta Games.",
+    "da": "Lykta er svensk for lanterne, så vores navn betyder “Lantern Games”. Vi ville have et særligt navn, så vi valgte Lykta Games.",
+    "de": "Lykta ist das schwedische Wort für Laterne, unser Name bedeutet also „Lantern Games“. Wir wollten einen unverwechselbaren Namen und haben uns deshalb für Lykta Games entschieden.",
+    "es": "Lykta significa farol en sueco, así que nuestro nombre quiere decir «Lantern Games». Queríamos un nombre con personalidad propia, y por eso elegimos Lykta Games.",
+    "es-419": "Lykta significa farol en sueco, así que nuestro nombre quiere decir “Lantern Games”. Queríamos un nombre con personalidad propia, y por eso elegimos Lykta Games.",
+    "fr": "Lykta signifie lanterne en suédois : notre nom veut donc dire « Lantern Games ». Nous voulions un nom bien à nous, alors nous avons choisi Lykta Games.",
+    "it": "Lykta in svedese significa lanterna, quindi il nostro nome vuol dire “Lantern Games”. Volevamo un nome che si distinguesse, così abbiamo scelto Lykta Games.",
+    "hu": "A lykta svédül lámpást jelent, a nevünk tehát annyit tesz: „Lantern Games”. Egyedi nevet szerettünk volna, ezért választottuk a Lykta Games nevet.",
+    "nl": "Lykta is Zweeds voor lantaarn, dus onze naam betekent ‘Lantern Games’. We wilden een eigen, herkenbare naam en kozen daarom voor Lykta Games.",
+    "pl": "Lykta to po szwedzku latarnia, więc nasza nazwa znaczy „Lantern Games”. Chcieliśmy mieć charakterystyczną nazwę, dlatego wybraliśmy Lykta Games.",
+    "pt-BR": "Lykta é lanterna em sueco, então nosso nome significa “Lantern Games”. Queríamos um nome marcante, por isso escolhemos Lykta Games.",
+    "pt-PT": "Lykta é lanterna em sueco, por isso o nosso nome significa “Lantern Games”. Queríamos um nome distintivo e escolhemos Lykta Games.",
+    "fi": "Lykta on ruotsia ja tarkoittaa lyhtyä, joten nimemme merkitsee ”Lantern Games”. Halusimme omaleimaisen nimen, joten valitsimme nimen Lykta Games.",
+    "tr": "Lykta, İsveççede fener demektir; yani adımız “Lantern Games” anlamına gelir. Kendine özgü bir ad istedik ve Lykta Games’i seçtik.",
+    "ru": "Lykta по-шведски значит «фонарь», так что наше название переводится как «Lantern Games». Мы хотели запоминающееся имя и поэтому выбрали Lykta Games.",
+    "uk": "Lykta шведською означає «ліхтар», тож наша назва перекладається як «Lantern Games». Ми хотіли виразну назву й тому обрали Lykta Games.",
+    "th": "Lykta เป็นภาษาสวีเดน แปลว่าโคมไฟ ชื่อของเราจึงหมายถึง “Lantern Games” เราอยากได้ชื่อที่โดดเด่น จึงเลือกชื่อ Lykta Games",
+    "ko": "Lykta는 스웨덴어로 등불이라는 뜻이라, 저희 이름은 “Lantern Games”를 의미해요. 개성 있는 이름을 원해서 Lykta Games로 정했어요.",
+    "ja": "Lyktaはスウェーデン語でランタンという意味で、スタジオ名は「Lantern Games」を表しています。印象に残る名前にしたいと考え、Lykta Gamesと名付けました。",
+    "zh-Hans": "Lykta 在瑞典语中是“灯笼”的意思，所以我们的名字就是“Lantern Games”。我们想要一个独特的名字，于是选择了 Lykta Games。",
+    "zh-Hant": "Lykta 在瑞典語中是「燈籠」的意思，所以我們的名字就是「Lantern Games」。我們想要一個獨特的名字，於是選擇了 Lykta Games。"
   },
   "warm": {
     "en": "Warm",
-    "sv": "Varmt"
+    "sv": "Varmt",
+    "cs": "Teplý",
+    "da": "Varmt",
+    "de": "Warm",
+    "es": "Cálido",
+    "es-419": "Cálido",
+    "fr": "Chaud",
+    "it": "Caldo",
+    "hu": "Meleg",
+    "nl": "Warm",
+    "pl": "Ciepły",
+    "pt-BR": "Quente",
+    "pt-PT": "Quente",
+    "fi": "Lämmin",
+    "tr": "Sıcak",
+    "ru": "Тёплое",
+    "uk": "Теплий",
+    "th": "อบอุ่น",
+    "ko": "따뜻하게",
+    "ja": "ウォーム",
+    "zh-Hans": "暖色",
+    "zh-Hant": "暖色"
   },
   "we_re_a_swedish_indie_games_studio_making_games_we_d_want_to_play": {
     "en": "We're a Swedish indie games studio making games we'd want to play. Welcome to our little corner of game development.",
-    "sv": "Vi är en svensk indiespelstudio som gör spel vi själva vill spela. Välkommen till vår lilla del av spelutvecklingsvärlden."
+    "sv": "Vi är en svensk indiespelstudio som gör spel vi själva vill spela. Välkommen till vår lilla del av spelutvecklingsvärlden.",
+    "cs": "Jsme švédské nezávislé herní studio a děláme hry, které bychom si sami chtěli zahrát. Vítejte v našem malém koutku herního vývoje.",
+    "da": "Vi er et svensk indiespilstudie, der laver spil, vi selv har lyst til at spille. Velkommen til vores lille hjørne af spiludvikling.",
+    "de": "Wir sind ein schwedisches Indie-Spielestudio und machen Spiele, die wir selbst gern spielen würden. Willkommen in unserer kleinen Ecke der Spieleentwicklung.",
+    "es": "Somos un estudio sueco de juegos independientes y hacemos juegos a los que nosotros mismos querríamos jugar. Te damos la bienvenida a nuestro pequeño rincón del desarrollo de videojuegos.",
+    "es-419": "Somos un estudio sueco de juegos independientes y hacemos juegos que nosotros mismos querríamos jugar. Te damos la bienvenida a nuestro pequeño rincón del desarrollo de videojuegos.",
+    "fr": "Nous sommes un studio suédois de jeux indépendants et nous créons des jeux auxquels nous aimerions jouer nous-mêmes. Bienvenue dans notre petit coin du développement de jeux.",
+    "it": "Siamo uno studio svedese di giochi indie e creiamo giochi a cui vorremmo giocare noi stessi. Ti diamo il benvenuto nel nostro piccolo angolo dello sviluppo di videogiochi.",
+    "hu": "Svéd független játékstúdió vagyunk, és olyan játékokat készítünk, amelyekkel mi magunk is szívesen játszanánk. Üdvözlünk a mi kis sarkunkban a játékfejlesztés világában.",
+    "nl": "We zijn een Zweedse indiegamestudio en maken games die we zelf zouden willen spelen. Welkom in ons kleine hoekje van de gameontwikkeling.",
+    "pl": "Jesteśmy szwedzkim niezależnym studiem i tworzymy gry, w które sami chcielibyśmy grać. Witamy w naszym małym zakątku świata tworzenia gier.",
+    "pt-BR": "Somos um estúdio sueco de jogos independentes e fazemos jogos que nós mesmos gostaríamos de jogar. Boas-vindas ao nosso cantinho do desenvolvimento de jogos.",
+    "pt-PT": "Somos um estúdio sueco de jogos independentes e fazemos jogos que nós próprios gostaríamos de jogar. Damos-te as boas-vindas ao nosso cantinho do desenvolvimento de jogos.",
+    "fi": "Olemme ruotsalainen indiepelistudio ja teemme pelejä, joita haluaisimme itse pelata. Tervetuloa meidän pieneen pelinkehityksen nurkkaukseemme.",
+    "tr": "Kendimizin de oynamak isteyeceği oyunlar yapan İsveçli bir bağımsız oyun stüdyosuyuz. Oyun geliştirme dünyasındaki küçük köşemize hoş geldin.",
+    "ru": "Мы — шведская независимая студия и делаем игры, в которые хотели бы играть сами. Добро пожаловать в наш маленький уголок мира разработки игр.",
+    "uk": "Ми — шведська незалежна студія й робимо ігри, у які хотіли б грати самі. Ласкаво просимо до нашого маленького куточка світу розробки ігор.",
+    "th": "เราเป็นสตูดิโอเกมอินดี้จากสวีเดนที่ทำเกมที่เราเองก็อยากเล่น ยินดีต้อนรับสู่มุมเล็ก ๆ ของเราในโลกการพัฒนาเกม",
+    "ko": "저희는 스스로 플레이하고 싶은 게임을 만드는 스웨덴의 인디 게임 스튜디오예요. 게임 개발 세계 속 저희의 작은 공간에 오신 것을 환영해요.",
+    "ja": "私たちは、自分たちが遊びたいと思えるゲームを作る、スウェーデンのインディーゲームスタジオです。ゲーム開発の世界の小さな一角へようこそ。",
+    "zh-Hans": "我们是一家瑞典独立游戏工作室，制作自己也想玩的游戏。欢迎来到我们在游戏开发世界里的小角落。",
+    "zh-Hant": "我們是一間瑞典獨立遊戲工作室，製作自己也想玩的遊戲。歡迎來到我們在遊戲開發世界裡的小角落。"
   },
   "welcome": {
     "en": "Welcome",
-    "sv": "Välkommen"
+    "sv": "Välkommen",
+    "cs": "Vítejte",
+    "da": "Velkommen",
+    "de": "Willkommen",
+    "es": "Inicio",
+    "es-419": "Inicio",
+    "fr": "Bienvenue",
+    "it": "Home",
+    "hu": "Üdvözlünk",
+    "nl": "Welkom",
+    "pl": "Witamy",
+    "pt-BR": "Início",
+    "pt-PT": "Início",
+    "fi": "Tervetuloa",
+    "tr": "Hoş geldin",
+    "ru": "Добро пожаловать",
+    "uk": "Ласкаво просимо",
+    "th": "ยินดีต้อนรับ",
+    "ko": "환영합니다",
+    "ja": "ようこそ",
+    "zh-Hans": "欢迎",
+    "zh-Hant": "歡迎"
   },
   "welcome_join_discord": {
     "en": "Join our Discord",
-    "sv": "Gå med i vår Discord"
+    "sv": "Gå med i vår Discord",
+    "cs": "Přidejte se na náš Discord",
+    "da": "Vær med på vores Discord",
+    "de": "Komm auf unseren Discord",
+    "es": "Únete a nuestro Discord",
+    "es-419": "Únete a nuestro Discord",
+    "fr": "Rejoignez notre Discord",
+    "it": "Unisciti al nostro Discord",
+    "hu": "Csatlakozz a Discordunkhoz",
+    "nl": "Kom op onze Discord",
+    "pl": "Dołącz do naszego Discorda",
+    "pt-BR": "Entre no nosso Discord",
+    "pt-PT": "Junta-te ao nosso Discord",
+    "fi": "Liity Discordiimme",
+    "tr": "Discord’umuza katıl",
+    "ru": "Заходите в наш Discord",
+    "uk": "Приєднуйтеся до нашого Discord",
+    "th": "เข้าร่วม Discord ของเรา",
+    "ko": "Discord에 참여하세요",
+    "ja": "Discordに参加する",
+    "zh-Hans": "加入我们的 Discord",
+    "zh-Hant": "加入我們的 Discord"
   },
   "welcome_lyktagames": {
     "en": "Welcome · LyktaGames",
-    "sv": "Välkommen · LyktaGames"
-  },
-  "welcome_mailing_soon": {
-    "en": ". Our mailing list is coming soon, so you’ll be able to get updates by email too.",
-    "sv": ". Vårt nyhetsbrev kommer snart, så du kommer också att kunna få uppdateringar via e-post."
+    "sv": "Välkommen · LyktaGames",
+    "cs": "Vítejte · LyktaGames",
+    "da": "Velkommen · LyktaGames",
+    "de": "Willkommen · LyktaGames",
+    "es": "Inicio · LyktaGames",
+    "es-419": "Inicio · LyktaGames",
+    "fr": "Bienvenue · LyktaGames",
+    "it": "Home · LyktaGames",
+    "hu": "Üdvözlünk · LyktaGames",
+    "nl": "Welkom · LyktaGames",
+    "pl": "Witamy · LyktaGames",
+    "pt-BR": "Início · LyktaGames",
+    "pt-PT": "Início · LyktaGames",
+    "fi": "Tervetuloa · LyktaGames",
+    "tr": "Hoş geldin · LyktaGames",
+    "ru": "Добро пожаловать · LyktaGames",
+    "uk": "Ласкаво просимо · LyktaGames",
+    "th": "ยินดีต้อนรับ · LyktaGames",
+    "ko": "환영합니다 · LyktaGames",
+    "ja": "ようこそ · LyktaGames",
+    "zh-Hans": "欢迎 · LyktaGames",
+    "zh-Hant": "歡迎 · LyktaGames"
   },
   "welcome_players": {
     "en": "Explore our games or learn more about us.",
-    "sv": "Upptäck våra spel eller läs mer om oss."
+    "sv": "Upptäck våra spel eller läs mer om oss.",
+    "cs": "Prohlédněte si naše hry nebo se o nás dozvíte víc.",
+    "da": "Udforsk vores spil, eller læs mere om os.",
+    "de": "Entdecke unsere Spiele oder erfahre mehr über uns.",
+    "es": "Descubre nuestros juegos o conócenos mejor.",
+    "es-419": "Descubre nuestros juegos o conócenos mejor.",
+    "fr": "Découvrez nos jeux ou apprenez-en plus sur nous.",
+    "it": "Scopri i nostri giochi o leggi di più su di noi.",
+    "hu": "Fedezd fel a játékainkat, vagy tudj meg többet rólunk.",
+    "nl": "Ontdek onze games of lees meer over ons.",
+    "pl": "Poznaj nasze gry lub dowiedz się o nas więcej.",
+    "pt-BR": "Conheça nossos jogos ou saiba mais sobre nós.",
+    "pt-PT": "Descobre os nossos jogos ou fica a saber mais sobre nós.",
+    "fi": "Tutustu peleihimme tai lue lisää meistä.",
+    "tr": "Oyunlarımızı keşfet ya da hakkımızda daha fazla bilgi al.",
+    "ru": "Посмотрите наши игры или узнайте больше о нас.",
+    "uk": "Перегляньте наші ігри або дізнайтеся більше про нас.",
+    "th": "สำรวจเกมของเรา หรือทำความรู้จักเราให้มากขึ้น",
+    "ko": "저희 게임을 둘러보거나 저희에 대해 더 알아보세요.",
+    "ja": "私たちのゲームやスタジオについて、もっとご覧ください。",
+    "zh-Hans": "看看我们的游戏，或进一步了解我们。",
+    "zh-Hant": "看看我們的遊戲，或進一步認識我們。"
   },
   "welcome_to_lykta_games": {
     "en": "Welcome to Lykta Games",
-    "sv": "Välkommen till Lykta Games"
+    "sv": "Välkommen till Lykta Games",
+    "cs": "Vítejte v Lykta Games",
+    "da": "Velkommen til Lykta Games",
+    "de": "Willkommen bei Lykta Games",
+    "es": "Te damos la bienvenida a Lykta Games",
+    "es-419": "Te damos la bienvenida a Lykta Games",
+    "fr": "Bienvenue chez Lykta Games",
+    "it": "Ti diamo il benvenuto in Lykta Games",
+    "hu": "Üdvözlünk a Lykta Games oldalán",
+    "nl": "Welkom bij Lykta Games",
+    "pl": "Witamy w Lykta Games",
+    "pt-BR": "Boas-vindas à Lykta Games",
+    "pt-PT": "Damos-te as boas-vindas à Lykta Games",
+    "fi": "Tervetuloa Lykta Gamesiin",
+    "tr": "Lykta Games’e hoş geldin",
+    "ru": "Добро пожаловать в Lykta Games",
+    "uk": "Ласкаво просимо до Lykta Games",
+    "th": "ยินดีต้อนรับสู่ Lykta Games",
+    "ko": "Lykta Games에 오신 것을 환영합니다",
+    "ja": "Lykta Gamesへようこそ",
+    "zh-Hans": "欢迎来到 Lykta Games",
+    "zh-Hant": "歡迎來到 Lykta Games"
   },
   "welcome_updates_intro": {
     "en": "Want updates and announcements?",
-    "sv": "Vill du få nyheter och veta vad som är på gång?"
+    "sv": "Vill du få nyheter och veta vad som är på gång?",
+    "cs": "Chcete novinky a oznámení?",
+    "da": "Vil du have nyheder og opdateringer?",
+    "de": "Du möchtest Neuigkeiten und Ankündigungen erhalten?",
+    "es": "¿Quieres recibir novedades y anuncios?",
+    "es-419": "¿Quieres recibir novedades y anuncios?",
+    "fr": "Vous voulez recevoir nos nouvelles et nos annonces ?",
+    "it": "Vuoi ricevere novità e annunci?",
+    "hu": "Szeretnél híreket és bejelentéseket kapni?",
+    "nl": "Wil je nieuws en aankondigingen ontvangen?",
+    "pl": "Chcesz otrzymywać nowości i ogłoszenia?",
+    "pt-BR": "Quer receber novidades e anúncios?",
+    "pt-PT": "Queres receber novidades e anúncios?",
+    "fi": "Haluatko uutisia ja ilmoituksia?",
+    "tr": "Haberleri ve duyuruları almak ister misin?",
+    "ru": "Хотите получать новости и анонсы?",
+    "uk": "Хочете отримувати новини й анонси?",
+    "th": "อยากรับข่าวสารและประกาศไหม",
+    "ko": "새 소식과 공지를 받고 싶으신가요?",
+    "ja": "最新情報やお知らせを受け取りたいですか？",
+    "zh-Hans": "想获取最新消息和公告吗？",
+    "zh-Hant": "想收到最新消息和公告嗎？"
   }
 };

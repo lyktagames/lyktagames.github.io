@@ -1,4 +1,5 @@
-# Temporary: publishes the pages branch while GitHub's own Pages build is stuck. The next release removes it.
+# Publishes the pages branch. Copied here by the release; edit tools/publish.yml in the source.
+# GitHub's own Pages build got stuck in its queue on 2026-12-30, this one has its own.
 name: Publish pages
 on:
   push:
@@ -9,7 +10,7 @@ permissions:
   pages: write
   id-token: write
 concurrency:
-  group: publish-pages-workflow
+  group: publish-pages
   cancel-in-progress: true
 jobs:
   publish:

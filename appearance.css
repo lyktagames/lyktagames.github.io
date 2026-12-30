@@ -12,13 +12,11 @@ header>nav:not([data-nav-parent]){order:0;margin-right:auto}
 header>.preferences{order:1}
 .header-home{order:2;display:flex;flex:none}
 .header-logo{display:block;width:42px;height:44px;object-fit:contain}
-#welcome,#about{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,32%);gap:32px;align-items:center}
 .welcome-logo{position:relative}
 .welcome-logo img,.welcome-logo video{display:block;width:100%;height:auto}
 .welcome-logo video{display:none}
 .welcome-logo.is-playing video{display:block}
 .welcome-logo.is-playing>img{display:none}
-@media(max-width:760px){#welcome,#about{grid-template-columns:1fr;gap:16px}.welcome-logo{width:min(100%,320px);justify-self:center}}
 @media(prefers-reduced-motion:reduce){.welcome-logo.is-playing video{display:none}.welcome-logo.is-playing>img{display:block}}
 .developer-nav{order:3;flex-basis:100%;min-width:0;font-size:13px;gap:0 14px;margin:0;padding:0 10px;box-sizing:border-box;background:var(--inset);border:0;border-radius:0 0 8px 8px;max-width:100%}
 .developer-nav a{min-height:32px}

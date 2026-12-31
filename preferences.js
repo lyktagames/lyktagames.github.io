@@ -5,17 +5,18 @@
   // The languages of our games, in the order their settings show them.
   const languages = {
     en: 'English', cs: 'Čeština', da: 'Dansk', de: 'Deutsch', es: 'Español (España)', 'es-419': 'Español (Latinoamérica)',
-    fr: 'Français', it: 'Italiano', hu: 'Magyar', nl: 'Nederlands', pl: 'Polski', 'pt-BR': 'Português (Brasil)',
+    fr: 'Français', it: 'Italiano', hu: 'Magyar', nl: 'Nederlands', nb: 'Norsk', pl: 'Polski', 'pt-BR': 'Português (Brasil)',
     'pt-PT': 'Português (Portugal)', fi: 'Suomi', sv: 'Svenska', tr: 'Türkçe', ru: 'Русский', uk: 'Українська',
     th: 'ไทย', ko: '한국어', ja: '日本語', 'zh-Hans': '简体中文', 'zh-Hant': '繁體中文'
   };
-  // Three languages have two each; the browser's region or script says which.
+  // Three languages have two each; the browser's region or script says which. Norwegian has three tags.
   function match(tag) {
     tag = tag.toLowerCase();
     const main = tag.split('-')[0];
     const code = main === 'zh' ? (/hant/.test(tag) || (!/hans/.test(tag) && /-(tw|hk|mo)$/.test(tag)) ? 'zh-Hant' : 'zh-Hans')
       : main === 'es' ? (/^es(-es)?$/.test(tag) ? 'es' : 'es-419')
-      : main === 'pt' ? (tag === 'pt-br' ? 'pt-BR' : 'pt-PT') : main;
+      : main === 'pt' ? (tag === 'pt-br' ? 'pt-BR' : 'pt-PT')
+      : main === 'no' || main === 'nn' ? 'nb' : main;
     return Object.hasOwn(languages, code) ? code : 'en';
   }
   const saved = read('lykta.language');

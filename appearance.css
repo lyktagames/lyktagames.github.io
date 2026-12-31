@@ -39,7 +39,7 @@ article,.store,.hint article,.timeline-tooltip{background:var(--surface);color:v
 /* The closed language picker shows a flag (--flag: its place in flags.svg) and an arrow; its padding pushes the name out of sight. The open list has the names. */
 .preferences label{position:relative}.preferences select{appearance:none;box-sizing:border-box;width:44px;height:20px;padding:0 0 0 44px;overflow:hidden;font:inherit;line-height:20px;background:linear-gradient(45deg,transparent 50%,var(--ink) 50%) 32px 8px/5px 5px no-repeat,linear-gradient(-45deg,transparent 50%,var(--ink) 50%) 37px 8px/5px 5px no-repeat,var(--surface);color:var(--ink);border:0;border-radius:3px;cursor:pointer}
 .preferences select option{background:var(--surface);color:var(--ink)}
-.preferences label::before,.preferences option::before{content:"";width:24px;height:16px;border-radius:2px;background:url(/assets/flags.svg) 0 calc(var(--flag,0)*-16px)/24px 368px;box-shadow:0 0 0 1px #0004}.preferences label::before{position:absolute;left:3px;top:2px;pointer-events:none}
+.preferences label::before,.preferences option::before{content:"";width:24px;height:16px;border-radius:2px;background:url(/assets/flags.svg) 0 calc(var(--flag,0)*-16px)/24px 384px;box-shadow:0 0 0 1px #0004}.preferences label::before{position:absolute;left:3px;top:2px;pointer-events:none}
 /* Browsers that can style the open list show flags beside the names there too. */
 @supports(appearance:base-select){
 .preferences select,.preferences ::picker(select){appearance:base-select}.preferences select{min-width:0;min-height:0}.preferences select::picker-icon,.preferences option::checkmark{display:none}

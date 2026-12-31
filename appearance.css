@@ -36,7 +36,16 @@ article,.store,.hint article,.timeline-tooltip{background:var(--surface);color:v
 :root:is([data-theme="light"],[data-theme="warm"]) .route-track{stroke:#6b8087}
 .preferences{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:13px;line-height:20px;padding:0}
 .preferences label{display:flex;align-items:center;gap:6px;color:var(--muted)}
-.preferences select{font:inherit;line-height:20px;height:20px;max-width:120px;text-overflow:ellipsis;padding:0 2px;background:var(--surface);color:var(--ink);border:0;border-radius:3px}
+/* The closed language picker shows a flag (--flag: its place in flags.svg) and an arrow; its padding pushes the name out of sight. The open list has the names. */
+.preferences label{position:relative}.preferences select{appearance:none;box-sizing:border-box;width:44px;height:20px;padding:0 0 0 44px;overflow:hidden;font:inherit;line-height:20px;background:linear-gradient(45deg,transparent 50%,var(--ink) 50%) 32px 8px/5px 5px no-repeat,linear-gradient(-45deg,transparent 50%,var(--ink) 50%) 37px 8px/5px 5px no-repeat,var(--surface);color:var(--ink);border:0;border-radius:3px;cursor:pointer}
+.preferences select option{background:var(--surface);color:var(--ink)}
+.preferences label::before,.preferences option::before{content:"";width:24px;height:16px;border-radius:2px;background:url(/assets/flags.svg) 0 calc(var(--flag,0)*-16px)/24px 368px;box-shadow:0 0 0 1px #0004}.preferences label::before{position:absolute;left:3px;top:2px;pointer-events:none}
+/* Browsers that can style the open list show flags beside the names there too. */
+@supports(appearance:base-select){
+.preferences select,.preferences ::picker(select){appearance:base-select}.preferences select{min-width:0;min-height:0}.preferences select::picker-icon,.preferences option::checkmark{display:none}
+.preferences ::picker(select){margin-top:4px;padding:6px;border:1px solid var(--accent);border-radius:10px;background:var(--inset);color:var(--ink);box-shadow:0 8px 24px #0006}
+.preferences select option{display:flex;align-items:center;gap:8px;min-height:0;padding:4px 10px;border-radius:6px;background:none;font-size:15px;white-space:nowrap;cursor:pointer}.preferences select option:checked{font-weight:700}.preferences select option:is(:hover,:focus-visible){background:var(--surface)}
+}
 .theme-options{display:flex;align-items:center;gap:6px}
 .theme-choice{display:grid;place-items:center;width:20px;height:20px;box-sizing:border-box;padding:0;border:1px solid transparent;border-radius:50%;background:transparent;cursor:pointer;color:var(--ink)}
 .theme-choice::before{content:"";width:14px;height:14px;box-sizing:border-box;border:1px solid var(--line);border-radius:50%;background:var(--swatch)}

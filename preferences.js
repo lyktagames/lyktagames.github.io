@@ -52,6 +52,10 @@
         picker.replaceChildren(...Object.entries(languages).map(([code, name]) => new Option(name, code)));
       }
       picker.value = language;
+      picker.title = languages[language];
+      const flag = (node, code) => node.style.setProperty('--flag', Object.keys(languages).indexOf(code));
+      flag(picker.parentElement, language);
+      for (const option of picker.options) flag(option, option.value);
     }
     document.querySelectorAll('[data-theme-choice]').forEach(button => {
       button.setAttribute('aria-pressed', String(button.dataset.themeChoice === document.documentElement.dataset.theme));

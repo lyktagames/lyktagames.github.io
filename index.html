@@ -25,7 +25,7 @@ main p{color:var(--ink)}main .minigames p,main .minigames-play{color:var(--muted
 .languages:hover #language-list,.mark:focus~#language-list{visibility:visible}
 /* Phones: the preferences go above the title. */
 @media(max-width:759px){:root{--gap:14px}#welcome{grid-template-columns:minmax(0,1fr)}#welcome .preferences{grid-area:1/1}.welcome-copy{grid-area:2/1}}
-@media(min-width:760px){main{grid-template-columns:repeat(2,minmax(0,1fr))}#games{grid-column:1/-1}}
+@media(min-width:760px){main{grid-template-columns:repeat(2,minmax(0,1fr))}#games,#ai{grid-column:1/-1}}
 /* Big screens: the welcome and the games to the left, the rest in one column of its own to the right. */
 @media(min-width:1200px){
 body{display:grid;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr}main{display:contents}#welcome{grid-area:1/1/2/3}#welcome h1{font-size:clamp(26px,3.6vw - 16px,46px)}
@@ -51,6 +51,9 @@ body{display:grid;gap:var(--gap);grid-template-columns:repeat(3,minmax(0,1fr));g
 <p><span data-i18n="internationalization_goal">I want to get as close as possible to reaching all Steam's users in their preferred language.</span></p>
 <p class="languages"><span data-i18n="about_languages">Because of this I'm currently translating to 24 languages.</span> <button class="mark" type="button" aria-label="Language" data-i18n-aria-label="language" aria-describedby="language-list">i</button><span id="language-list" role="tooltip"><span style="--flag:0">English</span><span style="--flag:1">Čeština</span><span style="--flag:2">Dansk</span><span style="--flag:3">Deutsch</span><span style="--flag:4">Español (España)</span><span style="--flag:5">Español (Latinoamérica)</span><span style="--flag:6">Français</span><span style="--flag:7">Italiano</span><span style="--flag:8">Magyar</span><span style="--flag:9">Nederlands</span><span style="--flag:10">Norsk</span><span style="--flag:11">Polski</span><span style="--flag:12">Português (Brasil)</span><span style="--flag:13">Português (Portugal)</span><span style="--flag:14">Suomi</span><span style="--flag:15">Svenska</span><span style="--flag:16">Türkçe</span><span style="--flag:17">Русский</span><span style="--flag:18">Українська</span><span style="--flag:19">ไทย</span><span style="--flag:20">한국어</span><span style="--flag:21">日本語</span><span style="--flag:22">简体中文</span><span style="--flag:23">繁體中文</span></span></p>
 <p><span data-i18n="internationalization_formats">It’s also about more than words. My games write numbers and dates the way each language does and use the right plural forms. If you prefer another number format, you can choose it.</span></p></section>
+<section id="hardware" aria-labelledby="hardware-title"><h2 id="hardware-title"><span data-i18n="hardware_title">Made for the hardware you have</span></h2>
+<p><span data-i18n="hardware_goal">You shouldn't need a new gaming PC to play my games. I want them to run well on the hardware you already have, like a Steam Deck or a laptop with integrated graphics.</span></p>
+<p><span data-i18n="hardware_settings">All of my games have built-in tools to find the best settings for your hardware.</span></p></section>
 <section id="ai" aria-labelledby="ai-title"><h2 id="ai-title"><span data-i18n="ai_title">Do I use AI?</span></h2>
 <p><span data-i18n="ai_answer">Yes! I use it to build tools and to help me create my games, including code, graphics, 3D models and sound. Making it all in one place lets me shape everything to fit together, instead of always building around pre-made assets.</span></p>
 <p><span data-i18n="ai_background">I've been a gamer since the 90s and have worked with software development since 2008, which helps me steer and evaluate what AI creates.</span></p>
